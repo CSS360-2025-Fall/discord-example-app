@@ -1,0 +1,35 @@
+[
+  {
+    "userID": "5666186526",
+    "guesses": [],
+    "last_day_played": "12/10/2025",
+    "answer": "bible",
+    "last_day_answer_generated": "12/10/2025",
+    "wins": 1,
+    "losses": 0,
+    "streak": 2,
+    "didwin": true
+  },
+  {
+    "userID": "566706186526",
+    "guesses": [],
+    "last_day_played": "12/10/2025",
+    "answer": "acute",
+    "last_day_answer_generated": "12/10/2025",
+    "wins": 1,
+    "losses": 0,
+    "streak": 3,
+    "didwin": true
+  },
+  {
+    "userID": "566737327406186526",
+    "guesses": [],
+    "last_day_played": "12/10/2025",
+    "answer": "count",
+    "last_day_answer_generated": "12/10/2025",
+    "wins": 2,
+    "losses": 2,
+    "streak": 1,
+    "didwin": true
+  }
+]
